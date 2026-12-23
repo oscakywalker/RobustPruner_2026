@@ -218,7 +218,7 @@ keeps greedy DPP selection.
 
 ### 5 Citation
 
-If you find CDPruner useful for your research and applications, please cite using this BibTeX:
+If you find RobustPruner useful for your research and applications, please cite using this BibTeX:
 ```bibtex
 @inproceedings{zhu2026robustpruner,
   title = {RobustPruner: Decoupled Relevance and Uncertainty for Efficient Visual Token Pruning in MLLMs},
